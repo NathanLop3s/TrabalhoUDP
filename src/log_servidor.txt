@@ -1,0 +1,21 @@
+[2026-11-27 10:20:31] [servidor] [INICIO] [OK] Servidor na porta 5000 | pasta: C:\Users\Administrador\Desktop\Code\TrabalhoCristina\TrabalhoUDP\src\arquivos_servidor
+[2026-11-27 10:23:02] [192.168.18.243:54064] [REGISTER] [OK] Cliente conectado: cliente-Nathan-54064
+[2026-11-27 10:23:18] [127.0.0.1:59066] [REGISTER] [OK] Cliente conectado: cliente-Administrador-59066
+[2026-11-27 10:23:44] [192.168.18.243:54064] [UPLOAD] [INICIO] id=1 arquivo=2009463077.zip tamanho=1989440 fragmentos=1943
+[2026-11-27 10:23:52] [192.168.18.243:54064] [UPLOAD] [OK] id=1 salvo como 2009463077.zip | 1989440 bytes | sha256 ok
+[2026-11-27 10:23:52] [servidor] [UPDATE_LIST] [OK] Lista enviada para 2 cliente(s)
+[2026-11-27 10:24:01] [192.168.18.243:54064] [UPLOAD] [INICIO] id=2 arquivo=2009463077.zip tamanho=1989440 fragmentos=1943
+[2026-11-27 10:24:09] [192.168.18.243:54064] [UPLOAD] [OK] id=2 salvo como 2009463077 (1).zip (nome duplicado, renomeado) | 1989440 bytes | sha256 ok
+[2026-11-27 10:24:09] [servidor] [UPDATE_LIST] [OK] Lista enviada para 2 cliente(s)
+[2026-11-27 10:24:19] [192.168.18.243:54064] [DOWNLOAD] [INICIO] id=3 arquivo=2009463077 (1).zip tamanho=1989440 fragmentos=1943
+[2026-11-27 10:24:21] [192.168.18.243:54064] [DATA] [TIMEOUT] id=3 sem ACK do fragmento 332
+[2026-11-27 10:24:21] [192.168.18.243:54064] [DATA] [RETRANSMISSAO] id=3 fragmento 332 tentativa 2
+[2026-11-27 10:24:21] [192.168.18.243:54064] [DATA] [TIMEOUT] id=3 sem ACK do fragmento 332
+[2026-11-27 10:24:21] [192.168.18.243:54064] [DATA] [RETRANSMISSAO] id=3 fragmento 332 tentativa 3
+[2026-11-27 10:24:22] [192.168.18.243:54064] [DATA] [TIMEOUT] id=3 sem ACK do fragmento 332
+[2026-11-27 10:24:22] [192.168.18.243:54064] [DATA] [RETRANSMISSAO] id=3 fragmento 332 tentativa 4
+[2026-11-27 10:24:22] [192.168.18.243:54064] [DATA] [TIMEOUT] id=3 sem ACK do fragmento 332
+[2026-11-27 10:24:22] [192.168.18.243:54064] [DATA] [RETRANSMISSAO] id=3 fragmento 332 tentativa 5
+[2026-11-27 10:24:23] [192.168.18.243:54064] [DATA] [TIMEOUT] id=3 sem ACK do fragmento 332
+[2026-11-27 10:24:23] [192.168.18.243:54064] [DOWNLOAD] [ERRO] id=3 abortado após 5 tentativas (cliente não responde)
+[2026-11-27 10:24:49] [192.168.18.243:63496] [REGISTER] [OK] Cliente conectado: cliente-Nathan-63496
